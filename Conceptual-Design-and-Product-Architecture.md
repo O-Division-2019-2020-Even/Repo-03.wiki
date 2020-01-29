@@ -6,4 +6,4 @@
 5. Portable
 6. Affordable
 # Clustering of functions and sub-functions into subsystems in function tree
-![](![image](https://user-images.githubusercontent.com/59999352/73387176-26e2b080-42f6-11ea-802d-9f9b3b42dc39.png))
+![image](https://user-images.githubusercontent.com/59999352/73387410-8771ed80-42f6-11ea-9997-f20108e5f33a.png)
