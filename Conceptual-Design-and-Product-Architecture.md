@@ -5,3 +5,4 @@
 4. Play melodious music
 5. Portable
 6. Affordable
+# Clustering of functions and sub-functions into subsystems in function tree
