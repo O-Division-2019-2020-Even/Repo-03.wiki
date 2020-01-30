@@ -50,4 +50,4 @@ The bot displays the song it is currently playing.
 
 ## Problem Definition v1.3
 
-Design a semi-automatic Guitar playing musical bot which should be user friendly, affordable and also portable. It should play one tune for one minute and display the song it is playing. The cost of the bot should not exceed Rs.4000 and size of the bot should be around 2ft. x 2ft. such that the weight of the bot should not exceed 1kg. indicates on and off mode with led light.
+Design a semi-automatic Guitar playing musical bot which should be user friendly, affordable and also portable. It should play one tune for one minute and display the song it is playing. The cost of the bot should not exceed Rs.4000 and size of the bot should be around 2ft. x 2ft. such that the weight of the bot should not exceed 1kg. It should indicate on and off mode with led light.
