@@ -27,7 +27,7 @@ _For an upcoming event in KLETECH there is a need for robot which can play music
 | 4 | The robot should be portable |
 | 5 | The robot should display the song it is playing |
 
-## Problem Definition
+## Problem Definition v1.1
 Design a automated musical bot which should be user friendly and affordable and also portable. It should play one tune for one minute and display the song it is playing.
 
 ## 1.4 Constraints to the problem
@@ -39,7 +39,7 @@ Choice of instrument (Guitar).
 
 Weight of the bot (Within 1Kg).
 
-## Problem Definition
+## Problem Definition v1.2
 Design a semi-automatic Guitar playing musical bot which should be user friendly and affordable and also portable. It should play one tune for one minute and display the song it is playing. The cost of the bot should not exceed Rs.4000 and size of the bot should be around 2ft. x 2ft. such that the weight of the bot should not exceed 1kg.
 
 ## 1.5 Functions of the musical bot
@@ -48,6 +48,6 @@ The bot indicates on and off mode with led light.
 
 The bot displays the song it is currently playing.
 
-## Problem Definition
+## Problem Definition v1.3
 
 Design a semi-automatic Guitar playing musical bot which should be user friendly, affordable and also portable. It should play one tune for one minute and display the song it is playing. The cost of the bot should not exceed Rs.4000 and size of the bot should be around 2ft. x 2ft. such that the weight of the bot should not exceed 1kg. indicates on and off mode with led light.
