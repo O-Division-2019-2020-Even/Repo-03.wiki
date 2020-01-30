@@ -3,6 +3,7 @@ For an upcoming event in KLE TECH there is a need for robot which can play music
 # PERTINENT INFORMATION
 ## INTRODUCTION
 Recognizing the music is not just about note production, but also about communicating with the band members and the audiences. These robot musicians need to be made using a combination of techniques from animation, architecture, motion design and mechanical engineering. Instead of lifelong training, these robots rely on complex algorithms to identify tempo, beats, chord progressions and melodic dissonance and consonance. This project, therefore, aims to combine human creativity, emotion and aesthetic judgment with an algorithmic computational capability of computer, allowing human and artificial players to cooperate and build off each other’s ideas.
+
 ## SOURCES OF INFORMATION
 
 ## 4.What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
