@@ -35,12 +35,12 @@
 
 | **Objectives** | **Weightage** | **Design idea 1** | **Design idea 2** | **Design idea 3** |
 | --- | --- | --- | --- | --- |
-| User Friendly | 9 |   |   | DATUM |
-| Entertainment purpose | 8 |   |   | DATUM |
-| Play Guitar | 8 |   |   | DATUM |
-| Play melodious music  | 5 |   |   | DATUM |
-| Portable | 3 |   |   | DATUM |
-| Affordable | 3 |   |   | DATUM |
+| User Friendly | 9 |   |  +1 | DATUM |
+| Entertainment purpose | 8 |+1   |   | DATUM |
+| Play Guitar | 8 |   | 0  | DATUM |
+| Play melodious music  | 5 |   | 0  | DATUM |
+| Portable | 3 |   |  -2 | DATUM |
+| Affordable | 3 |   |  -1 | DATUM |
 | **+ SCORE** |   |   |   |   |
 | **- SCORE** |   |   |   |   |
 | **TOTAL** |   |   |   |   |
