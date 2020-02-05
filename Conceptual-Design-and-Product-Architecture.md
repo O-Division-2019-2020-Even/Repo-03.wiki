@@ -41,7 +41,7 @@
 | Play melodious music  | 5 |   | 0  | DATUM |
 | Portable | 3 |   |  -2 | DATUM |
 | Affordable | 3 |   |  -1 | DATUM |
-| **+ SCORE** |   |   |   |   |
-| **- SCORE** |   |   |   |   |
-| **TOTAL** |   |   |   |   |
+| **+ SCORE** |   |   | +2  |   |
+| **- SCORE** |   |   |  -3 |   |
+| **TOTAL** |   |   |   |  -1 |
 
