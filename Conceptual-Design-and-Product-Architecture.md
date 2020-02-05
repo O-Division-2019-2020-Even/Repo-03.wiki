@@ -39,15 +39,17 @@
 
 ## **2.PUGH chart**
 
-| **Objectives** | **Weightage** | **Design idea 1** | **Design idea 2** | **Design idea 3** |
-| --- | --- | --- | --- | --- |
-| User Friendly | 9 | +  | +1  | DATUM |
-| Entertainment purpose | 8 |  - |  +1 | DATUM |
-| Play Guitar | 8 |  0 | 0  | DATUM |
-| Play melodious music  | 5 | -  | 0  | DATUM |
-| Portable | 3 | -- |  -2 | DATUM |
-| Affordable | 3 |  0 |  -1 | DATUM |
-| **+ SCORE** |  |9   |  2 |   |
-| **- SCORE** | |19  | -3  |   |
-| **TOTAL** | |-10   | -1  |   |
+| **Objectives** | **Weightage** | **Design idea 1** | **Design idea 2** | **Design idea 3** | **Design idea 4** |
+| --- | --- | --- | --- | --- | --- |
+| User Friendly | 9 | + | - | DATUM | + |
+| Entertainment purpose | 8 | - | + | DATUM | 0 |
+| Play Guitar | 8 | 0 | 0 | DATUM | - |
+| Play melodious music  | 5 | - | 0 | DATUM | - |
+| Portable | 3 | -- | -- | DATUM | + |
+| Affordable | 3 | 0 | - | DATUM | 0 |
+| **+ SCORE** |   | 9 | 8 |   | 12 |
+| **- SCORE** |   | 19 | 18 |   | 13 |
+| **TOTAL** |   | -10 | -10 |   | -1 |
+
+The Selected Design is Design 3
 
