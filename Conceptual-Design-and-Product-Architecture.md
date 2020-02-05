@@ -15,10 +15,16 @@
 # Conceptual Designs
 ### Design 1
 ![image](https://user-images.githubusercontent.com/59999352/73862010-edfd8b00-4863-11ea-9263-10e44194efdd.png)
+
 ### Design 2
+![image](https://user-images.githubusercontent.com/59999352/73866956-c6122580-486b-11ea-9f94-c572a555ba48.png)
 
 ### Design 3
 ![image](https://user-images.githubusercontent.com/59999352/73862117-12f1fe00-4864-11ea-809e-68a19f776586.png)
+
+### Design 4
+![image](https://user-images.githubusercontent.com/59999352/73867114-18534680-486c-11ea-80ef-5d1b645c808f.png)
+
 
 ## **1. Assign weightage for the stated objectives**
 
@@ -35,13 +41,13 @@
 
 | **Objectives** | **Weightage** | **Design idea 1** | **Design idea 2** | **Design idea 3** |
 | --- | --- | --- | --- | --- |
-| User Friendly | 9 |   |  +1 | DATUM |
-| Entertainment purpose | 8 |    | +1  | DATUM |
-| Play Guitar | 8 |   | 0  | DATUM |
-| Play melodious music  | 5 |   | 0  | DATUM |
-| Portable | 3 |   |  -2 | DATUM |
-| Affordable | 3 |   |  -1 | DATUM |
-| **+ SCORE** |   |   | +2  |   |
-| **- SCORE** |   |   |  -3 |   |
-| **TOTAL** |   |   |  -1 |   |
+| User Friendly | 9 | +  |   | DATUM |
+| Entertainment purpose | 8 |  - |   | DATUM |
+| Play Guitar | 8 |  0 |   | DATUM |
+| Play melodious music  | 5 | -  |   | DATUM |
+| Portable | 3 | -- |   | DATUM |
+| Affordable | 3 |  0 |   | DATUM |
+| **+ SCORE** |  |9   |   |   |
+| **- SCORE** | |19  |   |   |
+| **TOTAL** | |-10   |   |   |
 
