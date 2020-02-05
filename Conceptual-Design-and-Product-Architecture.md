@@ -16,9 +16,9 @@
 ### Design 1
 ![image](https://user-images.githubusercontent.com/59999352/73862010-edfd8b00-4863-11ea-9263-10e44194efdd.png)
 ### Design 2
-![image](https://user-images.githubusercontent.com/59999352/73862117-12f1fe00-4864-11ea-809e-68a19f776586.png)
-### Design 3
 
+### Design 3
+![image](https://user-images.githubusercontent.com/59999352/73862117-12f1fe00-4864-11ea-809e-68a19f776586.png)
 
 ## **1. Assign weightage for the stated objectives**
 
