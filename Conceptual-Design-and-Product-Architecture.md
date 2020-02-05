@@ -8,12 +8,17 @@
 # Clustering of functions and sub-functions into subsystems in function tree
 ![image](https://user-images.githubusercontent.com/59999352/73387410-8771ed80-42f6-11ea-9997-f20108e5f33a.png)
 # Morphological Chart
+![image](https://user-images.githubusercontent.com/59999352/73859335-df14d980-485f-11ea-939d-844968b21f3a.png)
+
 
 
 # Conceptual Designs
 ### Design 1
+![image](https://user-images.githubusercontent.com/59999352/73862010-edfd8b00-4863-11ea-9263-10e44194efdd.png)
 ### Design 2
+![image](https://user-images.githubusercontent.com/59999352/73862117-12f1fe00-4864-11ea-809e-68a19f776586.png)
 ### Design 3
+
 
 ## **1. Assign weightage for the stated objectives**
 
