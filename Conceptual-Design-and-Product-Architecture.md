@@ -43,5 +43,5 @@
 | Affordable | 3 |   |  -1 | DATUM |
 | **+ SCORE** |   |   | +2  |   |
 | **- SCORE** |   |   |  -3 |   |
-| **TOTAL** |   |   |   |  -1 |
+| **TOTAL** |   |   |  -1 |   |
 
