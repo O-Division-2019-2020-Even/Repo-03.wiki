@@ -39,6 +39,10 @@ Choice of instrument (Guitar).
 
 Weight of the bot (Within 1Kg).
 
+It should play 1-2 tunes.
+
+The bot should be build within 12 weeks.
+
 ## Problem Definition v1.2
 Design a semi-automatic Guitar playing musical bot which should be user friendly and affordable and also portable. It should play one tune for one minute and display the song it is playing. The cost of the bot should not exceed Rs.4000 and size of the bot should be around 2ft. x 2ft. such that the weight of the bot should not exceed 1kg.
 
