@@ -7,6 +7,11 @@
 6. Affordable
 # Clustering of functions and sub-functions into subsystems in function tree
 ![image](https://user-images.githubusercontent.com/59999352/73387410-8771ed80-42f6-11ea-9997-f20108e5f33a.png)
+### List of Sub-systems
+* User Input
+* Notification
+* Device Support
+* Playing Strings & Chords
 # Morphological Chart
 ![image](https://user-images.githubusercontent.com/59999352/73859335-df14d980-485f-11ea-939d-844968b21f3a.png)
 
