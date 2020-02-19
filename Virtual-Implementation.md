@@ -1,6 +1,7 @@
 # 3D model of Sub systems 
 ## 1. User Input & Notification
 ## 2. Playing Strings
+![image](https://user-images.githubusercontent.com/59999352/74838078-e8667180-5348-11ea-863a-f5a293e27968.png)
 
 ## 3. Playing Chords
 # Bill of Materials (BOM) of subsystems :
