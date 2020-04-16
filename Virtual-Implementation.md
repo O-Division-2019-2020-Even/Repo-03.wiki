@@ -3,7 +3,7 @@
 ## 2. Playing Strings
 ![image](https://user-images.githubusercontent.com/59999352/74838078-e8667180-5348-11ea-863a-f5a293e27968.png)
 
-## 3. Playing Chords
+## 3. Playing chords
 # Bill of Materials (BOM) of subsystems :
 ## 1. User Input & Notification
 ## 2. Playing Strings
