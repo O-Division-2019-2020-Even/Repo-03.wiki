@@ -52,5 +52,5 @@
 ![image](https://user-images.githubusercontent.com/59999352/74832385-2c537980-533d-11ea-9947-06add1cd02b8.png)
 
 ## 3. Playing Chords
-
+![](![image](https://user-images.githubusercontent.com/59999352/79552176-4f3da800-80b8-11ea-8647-146fe7644531.png))
 
