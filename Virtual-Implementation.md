@@ -24,15 +24,33 @@
 
 #
 ## 3. Playing Chords
+#
+
+| Sl. no. | Part Name | Material with which part is made of | Specification | Quantity | Fabrication |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Breadboard - Half Size  | Plastic | 440pts | 1 | - |
+| 2 | Micro Controller | Arduino Mega  | 2560 R3  | 1 | - |
+| 3 | Toy Servo | - | SG90 | 6 | - |
+| 4 | Wall Adapter Power Supply | - | 12V 2A | 1 | - |
+| 5 | Voltage Regulator | - | 5v  | 1 | - |
+| 6 | Capacitor | Ceramic | 100nF | 1 | - |
+| 7 | USB Cable A to B  | - | - | 1 | - |
+| 8 | Electrolytic Capacitor | - | 1uF/50V | 1 |   |
+| 9 | Heatsink |   | TO-220 | 1 |   |
+| 10 | Jumper Wire Pack | - | M/M | 2 |   |
+
+#
 # Circuit Diagrams of Sub systems :
 ## 1. User Input & Notification
 ## 2. Playing Strings
 ![image](https://user-images.githubusercontent.com/59999352/74832290-f9a98100-533c-11ea-8a48-d843d5f01110.png)
 ## 3. Playing Chords
+![image](https://user-images.githubusercontent.com/59999352/74832290-f9a98100-533c-11ea-8a48-d843d5f01110.png)
 # Flow chart of sub systems
 ## 1. User Input & Notification
 ## 2. Playing Strings
 ![image](https://user-images.githubusercontent.com/59999352/74832385-2c537980-533d-11ea-9947-06add1cd02b8.png)
 
 ## 3. Playing Chords
+
 
