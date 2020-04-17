@@ -4,6 +4,9 @@
 ![image](https://user-images.githubusercontent.com/59999352/74838078-e8667180-5348-11ea-863a-f5a293e27968.png)
 
 ## 3. Playing chords
+![image](https://user-images.githubusercontent.com/59999352/79553245-d2abc900-80b9-11ea-9b86-c3719118a2fc.png)
+
+
 # Bill of Materials (BOM) of subsystems :
 ## 1. User Input & Notification
 ## 2. Playing Strings
@@ -52,5 +55,5 @@
 ![image](https://user-images.githubusercontent.com/59999352/74832385-2c537980-533d-11ea-9947-06add1cd02b8.png)
 
 ## 3. Playing Chords
-![](![image](https://user-images.githubusercontent.com/59999352/79552176-4f3da800-80b8-11ea-8647-146fe7644531.png))
+![image](https://user-images.githubusercontent.com/59999352/79552176-4f3da800-80b8-11ea-8647-146fe7644531.png)
 
