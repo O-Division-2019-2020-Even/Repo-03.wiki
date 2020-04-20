@@ -45,6 +45,9 @@
 | 10 | Jumper Wire Pack | - | M/M | 2 |   |
 
 #
+# BILL OF MATERIALS FOR THE WHOLE SYSTEM
+![image](https://user-images.githubusercontent.com/59999352/79717602-bd23e280-82f7-11ea-9c21-5dff5b92c5a4.png)
+
 # Circuit Diagrams of Sub systems :
 ## 1. User Input & Notification
 ## 2. Playing Strings
@@ -67,6 +70,10 @@
 
 ![image](https://user-images.githubusercontent.com/59999352/79716243-bc894d00-82f3-11ea-97b4-82dc2d6f7f25.png)
 ![image](https://user-images.githubusercontent.com/59999352/79716336-03774280-82f4-11ea-9df1-92b4a4fbf5d5.png)
+![image](https://user-images.githubusercontent.com/59999352/79716559-b182ec80-82f4-11ea-8b4e-a94c371a3043.png)
+![image](https://user-images.githubusercontent.com/59999352/79716614-db3c1380-82f4-11ea-8482-c40bfac92cc2.png)
 
+# CODE
+![image](https://user-images.githubusercontent.com/59999352/79717003-fe1af780-82f5-11ea-8d6d-b54d6442c24b.png)
 
 
