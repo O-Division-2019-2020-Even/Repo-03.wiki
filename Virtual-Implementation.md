@@ -1,6 +1,6 @@
 # 3D model of Sub systems 
 ## 1. User Input & Notification
-![image](https://user-images.githubusercontent.com/59999352/79554522-c7f23380-80bb-11ea-9cd1-5b530b11a978.png)
+![image](https://user-images.githubusercontent.com/59999352/79721634-50f9ac80-8300-11ea-8ee7-31dac81a7a75.png)
 
 ## 2. Playing Strings
 ![image](https://user-images.githubusercontent.com/59999352/74838078-e8667180-5348-11ea-863a-f5a293e27968.png)
