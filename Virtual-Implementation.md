@@ -11,6 +11,8 @@
 
 # Bill of Materials (BOM) of subsystems :
 ## 1. User Input & Notification
+![image](https://user-images.githubusercontent.com/59999352/79777464-ecb50800-8354-11ea-8e2b-507d4f812de2.png)
+
 ## 2. Playing Strings
 #
 
