@@ -59,3 +59,14 @@
 ## 3. Playing Chords
 ![image](https://user-images.githubusercontent.com/59999352/79552176-4f3da800-80b8-11ea-8647-146fe7644531.png)
 
+# INTERFACE PERFORMANCE SPECIFICATION
+## SUBSYSTEMS INVOLVED :
+1. USER INPUT
+2. PLAYING STRINGS
+3. HOLDING CHORDS
+
+![image](https://user-images.githubusercontent.com/59999352/79716243-bc894d00-82f3-11ea-97b4-82dc2d6f7f25.png)
+![image](https://user-images.githubusercontent.com/59999352/79716336-03774280-82f4-11ea-9df1-92b4a4fbf5d5.png)
+
+
+
