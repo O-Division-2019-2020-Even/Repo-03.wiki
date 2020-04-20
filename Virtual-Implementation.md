@@ -48,8 +48,9 @@
 # BILL OF MATERIALS FOR THE WHOLE SYSTEM
 ![image](https://user-images.githubusercontent.com/59999352/79717602-bd23e280-82f7-11ea-9c21-5dff5b92c5a4.png)
 
-# Circuit Diagrams of Sub systems :
+# Circuit Diagrams of Subsystems :
 ## 1. User Input & Notification
+![image](https://user-images.githubusercontent.com/59999352/79719329-f3fbf780-82fb-11ea-9df5-dbf9b57ad7e7.png)
 ## 2. Playing Strings
 ![image](https://user-images.githubusercontent.com/59999352/74832290-f9a98100-533c-11ea-8a48-d843d5f01110.png)
 ## 3. Playing Chords
