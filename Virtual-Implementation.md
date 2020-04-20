@@ -73,6 +73,9 @@
 ![image](https://user-images.githubusercontent.com/59999352/79716559-b182ec80-82f4-11ea-8b4e-a94c371a3043.png)
 ![image](https://user-images.githubusercontent.com/59999352/79716614-db3c1380-82f4-11ea-8482-c40bfac92cc2.png)
 
+# MOTOR SIZING
+![image](https://user-images.githubusercontent.com/59999352/79717885-7682b800-82f8-11ea-94a7-5ddbac4dddda.png)
+
 # CODE
 ![image](https://user-images.githubusercontent.com/59999352/79717003-fe1af780-82f5-11ea-8d6d-b54d6442c24b.png)
 
