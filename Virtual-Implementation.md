@@ -59,6 +59,8 @@
 ![image](https://user-images.githubusercontent.com/59999352/74832290-f9a98100-533c-11ea-8a48-d843d5f01110.png)
 # Flow chart of sub systems
 ## 1. User Input & Notification
+![image](https://user-images.githubusercontent.com/59999352/79945586-ba59f680-848b-11ea-9b07-59945971b7d3.png)
+
 ## 2. Playing Strings
 ![image](https://user-images.githubusercontent.com/59999352/74832385-2c537980-533d-11ea-9947-06add1cd02b8.png)
 
