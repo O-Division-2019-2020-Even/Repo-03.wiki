@@ -48,7 +48,8 @@
 
 #
 # BILL OF MATERIALS FOR THE WHOLE SYSTEM
-![image](https://user-images.githubusercontent.com/59999352/79717602-bd23e280-82f7-11ea-9c21-5dff5b92c5a4.png)
+![image](https://user-images.githubusercontent.com/59999352/79961484-6c052180-84a4-11ea-932e-a02f032a07c7.png)
+
 
 # Circuit Diagrams of Subsystems :
 ## 1. User Input & Notification
