@@ -70,7 +70,7 @@
 
 # MOTOR SIZING
 ![image](https://user-images.githubusercontent.com/59999352/79717885-7682b800-82f8-11ea-94a7-5ddbac4dddda.png)
-Total Current required = 12x360mA = 4.32A
+### Total Current required = 12x360mA = 4.32A
 
 # CODE
 ![image](https://user-images.githubusercontent.com/59999352/79717003-fe1af780-82f5-11ea-8d6d-b54d6442c24b.png)
